@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = ["crates/chess-core", "crates/pieces", "crates/board", "crates/srs"]
+
+# As in MyChessLab's own workspace; every crate here is MIT OR Apache-2.0 (its own `license`).
+[workspace.package]
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+[profile.dev]
+debug = "line-tables-only"

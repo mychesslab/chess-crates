@@ -1,0 +1,11 @@
+[Event "Setup"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[SetUp "1"]
+[FEN "4k3/8/8/8/8/8/4P3/4K3 b - - 0 23"]
+
+23... Kd7 24. e4 (24. -- Ke6) 24... Kd6 25. Kd2 *

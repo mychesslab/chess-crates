@@ -1,0 +1,12 @@
+[Event "Variations"]
+[Site "Home"]
+[Date "2026.10.19"]
+[Round "1"]
+[White "A"]
+[Black "B"]
+[Result "*"]
+
+{Opening comment.} 1. e4 {King's pawn} (1. d4 d5 (1... Nf6 2. c4 {Indian})
+2. c4 {Queen's Gambit}) (1. c4) 1... c5 $1 {Sicilian} 2. Nf3 (2. c3 {Alapin}
+2... d5) {Back to the main line} 2... d6 (2... Nc6 3. Bb5 (3. d4 cxd4) 3... g6)
+3. d4 cxd4 4. Nxd4 $1 {centre} 4... Nf6 5. Nc3 a6 {Najdorf} *

@@ -1,0 +1,11 @@
+[package]
+name = "srs"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+# D-CL.6 (owner, 2026-12-04, R-002 V-4): permissive like chess-core, for the repertoire app (public mirror T-296).
+license = "MIT OR Apache-2.0"
+publish.workspace = true
+description = "The repertoire trainer's scheduler: FSRS-6 with its default parameters, one grade per card a day (T-140 R4, session/brief/REPERTOIRE_R4.md D-R4.2)"
+
+[dependencies]

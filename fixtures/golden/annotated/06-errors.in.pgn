@@ -1,0 +1,21 @@
+[Event "Good 1"]
+
+1. e4 e5 *
+
+[Event "Illegal in variation"]
+
+1. e4 e5 (1... c5 2. Nf3 Nf6 3. Ke3) *
+
+[Event "Unclosed comment"]
+
+1. d4 {never closed d5 2. c4 *
+
+[Event "Chess960"]
+[Variant "Chess960"]
+
+1. e4 *
+
+[Event "Good 2"]
+[Result "1-0"]
+
+1. d4 d5 0-1

@@ -1,0 +1,13 @@
+[package]
+name = "chess-core"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+# D-CL.2: the chess layer is permissive (LICENSE-MIT, LICENSE-APACHE); the rest of the workspace stays UNLICENSED.
+license = "MIT OR Apache-2.0"
+publish.workspace = true
+description = "Every chess rule, once: SAN replay, FEN4, h64 + check hashes, move packing, last-visit refs"
+
+[dependencies]
+cozy-chess = "0.3.4"
+xxhash-rust = { version = "0.8.19", features = ["xxh3"] }

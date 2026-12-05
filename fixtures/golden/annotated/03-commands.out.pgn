@@ -1,0 +1,15 @@
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/abcdefgh"]
+[Date "2026.10.01"]
+[Round "-"]
+[White "me"]
+[Black "you"]
+[Result "0-1"]
+[UTCDate "2026.10.01"]
+[WhiteElo "1500"]
+
+1. e4 { [%eval 0.17] [%clk 0:03:00] } 1... e5 { [%eval 0.2] [%clk 0:02:58.5] }
+2. Qh5 Nc6 { [%cal Gf8c5,Rd8h4] [%csl Rf7] } 3. Bc4 { a line comment} 3... g6
+; it has } in it
+4. Qf3 { [%xyz keep  this   exactly] note } 4... Nf6 5. Qb3 { [%emt 0:00:12] }
+5... Nd4 0-1

@@ -1,0 +1,12 @@
+input_fen	fen4	h64	check	h64_source	note
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -	463b96181691fc9c	d284154e	polyglot	start
+rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1	rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -	823c9b50fd114196	173f1045	polyglot	1.e4 (e3 not legal, dropped)
+rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2	rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -	0756b94461c50fb0	26c2a512	polyglot	1.e4 d5
+rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2	rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq -	662fafb965db29d4	313d9a92	polyglot	1.e4 d5 2.e5
+rnbqkbnr/ppp1p1pp/8/3pPp2/8/8/PPPP1PPP/RNBQKBNR w KQkq f6 0 3	rnbqkbnr/ppp1p1pp/8/3pPp2/8/8/PPPP1PPP/RNBQKBNR w KQkq f6	22a48b5a8e47ff78	5674176c	polyglot	legal en passant kept
+rnbqkbnr/ppp1p1pp/8/3pPp2/8/8/PPPPKPPP/RNBQ1BNR b kq - 1 3	rnbqkbnr/ppp1p1pp/8/3pPp2/8/8/PPPPKPPP/RNBQ1BNR b kq -	652a607ca3f242c1	8dc11dbd	polyglot	white castling rights lost
+rnbq1bnr/ppp1pkpp/8/3pPp2/8/8/PPPPKPPP/RNBQ1BNR w - - 2 4	rnbq1bnr/ppp1pkpp/8/3pPp2/8/8/PPPPKPPP/RNBQ1BNR w - -	00fdd303c946bdd9	d08c4c54	polyglot	no castling rights
+rnbqkbnr/p1pppppp/8/8/PpP4P/8/1P1PPPP1/RNBQKBNR b KQkq c3 0 3	rnbqkbnr/p1pppppp/8/8/PpP4P/8/1P1PPPP1/RNBQKBNR b KQkq c3	3c8123ea7b067637	fdd1399e	polyglot	legal en passant kept
+rnbqkbnr/p1pppppp/8/8/P6P/R1p5/1P1PPPP1/1NBQKBNR b Kkq - 1 4	rnbqkbnr/p1pppppp/8/8/P6P/R1p5/1P1PPPP1/1NBQKBNR b Kkq -	5c3f9b829b279560	d59e844f	polyglot	queenside right lost
+7k/8/8/KPp4r/8/8/8/8 w - c6 0 2	7k/8/8/KPp4r/8/8/8/8 w - -	d9d51c15b3e3dbc8	aed232ee	pinned	en passant pseudo-legal but illegal (pin): dropped, differs from Polyglot
+7k/8/8/KPp5/8/8/8/7r w - c6 0 2	7k/8/8/KPp5/8/8/8/7r w - c6	5dd890e8f6877b96	2e1ee168	pinned	same without the pin: kept
