@@ -9,5 +9,7 @@ publish.workspace = true
 description = "Every chess rule, once: SAN replay, FEN4, h64 + check hashes, move packing, last-visit refs"
 
 [dependencies]
-cozy-chess = "0.3.4"
+# Our copy of 0.3.4 (vendor/cozy-chess/MYCHESSLAB.md, C-11): the slider table built at start-up in
+# WebAssembly, not shipped (~40 KB gz off every page part that uses this crate).
+cozy-chess = { version = "0.3.4", path = "../../vendor/cozy-chess" }
 xxhash-rust = { version = "0.8.19", features = ["xxh3"] }

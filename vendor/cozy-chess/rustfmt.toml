@@ -1,0 +1,2 @@
+# Upstream code, kept as it is (MYCHESSLAB.md): not reformatted by our `cargo fmt --all`.
+disable_all_formatting = true

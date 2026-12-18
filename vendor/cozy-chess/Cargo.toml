@@ -1,0 +1,23 @@
+# MyChessLab's copy of cozy-chess 0.3.4 (MIT, analog-hors; LICENSE), unchanged except where
+# MYCHESSLAB.md says (the Sentinel's C-11, owner ruled A 2026-12-18-2). chess-core depends on it
+# by path, so the public mirror (mychesslab/chess-crates) carries it too.
+[package]
+name = "cozy-chess"
+version = "0.3.4"
+authors = ["analog-hors <44050761+analog-hors@users.noreply.github.com>"]
+edition = "2021"
+license = "MIT"
+description = "Rust Chess and Chess960 move generation library (MyChessLab's copy: the slider table built at start-up in WebAssembly)"
+homepage = "https://github.com/analog-hors/cozy-chess/"
+repository = "https://github.com/analog-hors/cozy-chess/"
+publish = false
+
+[dependencies]
+cozy-chess-types = "0.2.2"
+
+[build-dependencies]
+cozy-chess-types = "0.2.2"
+
+[features]
+std = ["cozy-chess-types/std"]
+pext = ["cozy-chess-types/pext"]
